@@ -153,8 +153,9 @@ npm run build        # writes dist/index.html -- commit the result
 <details>
 <summary><b>My part (Preston Cobb)</b></summary>
 
-I owned the challenge set and red-flag role, and the security and honesty work around it:
+I was the lead project manager, delegating tasks across the team. I also owned the challenge set and red-flag role, security, and digital presentation:
 
+- Led project management and task delegation.
 - Built the 208-row modern challenge set with provenance, paraphrases and hard negatives, and the paraphrase robustness check.
 - Wrote the red-flag rule engine and its tests, including the fix that stops it flagging employers' own anti-scam notices.
 - Hardened the app: input length cap, Unicode normalization against disguised lettering, HTML-escaping tests, privacy wording, and the "Too short to judge" verdict.
